@@ -6,7 +6,7 @@ import { calculateReport } from './lib/engine';
 import { loadDraft, saveDraft, saveReport } from './lib/storage';
 import { money, compact } from './lib/format';
 import { validateIntake, toWorkloadLines } from './lib/intake';
-import type { TaskType, Quality, WorkloadLine, Report } from './types';
+import type { TaskType, Quality, WorkloadLine, Report } from './types'; 
 
 const newLine = (n:number):WorkloadLine => ({
   id:`workload-${n}`, label:n===1?'Production assistant':'New workload',
