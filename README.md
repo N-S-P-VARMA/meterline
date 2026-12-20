@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Meterline — LLM Cost Optimizer
 
 A free workload cost review for engineering teams using LLM APIs. It compares current token spend with model right-sizing, prompt caching, batch processing, routing and a clearly labelled committed-capacity scenario.
@@ -52,3 +53,6 @@ The frontend is a Vite app. Build with `npm run build` and deploy `dist/` to a s
 - Shareable reports are browser-local in this starter. Server persistence, public-safe projection and dynamic OG image generation must be completed before claiming cross-device sharing.
 - The lead endpoint uses an in-memory rate limiter as a sample; production needs a durable shared limiter and atomic daily AI budget ledger.
 - Customer interview notes, build log, screenshots, demo, live URL, GitHub repo and green CI checks must be supplied from real execution. Do not fabricate them.
+=======
+# meterline
+>>>>>>> d10ca8dd1a9c1088f23c566c91a09c746d8b7e20
